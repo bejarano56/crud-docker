@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS calculadora;
+USE calculadora;
+
+CREATE TABLE IF NOT EXISTS operaciones (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    descripcion VARCHAR(255) NOT NULL,
+    valor DECIMAL(10,2) NOT NULL
+);
